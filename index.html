@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verbal Fluency</title>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<main>
+<p><a href="https://damonigraham427-ship-it.github.io/exams/">&larr; Main portal</a></p>
+<h1>Verbal Fluency Test</h1>
+<p class="check-note">Timed word production: 60 seconds per trial. Type a word, press Enter, keep going until time runs out.</p>
+<p class="check-note">Source: <a href="https://en.wikipedia.org/wiki/Verbal_fluency_test">Verbal fluency test — Wikipedia</a></p>
+
+<section id="trial-list"></section>
+
+<section id="trial-box" hidden>
+<h2 id="trial-title"></h2>
+<p id="trial-prompt"></p>
+<p id="trial-timer" class="vf-timer">60</p>
+<p>
+<input id="trial-input" type="text" autocomplete="off" autocapitalize="none" placeholder="Type a word, press Enter">
+<button id="trial-add" type="button">Add</button>
+</p>
+<p id="trial-count" class="check-note"></p>
+<ol id="trial-words"></ol>
+<p><button id="trial-stop" type="button">End trial now</button></p>
+</section>
+
+<section id="result-box" hidden>
+<h2 id="result-title"></h2>
+<p id="result-score"></p>
+<p id="result-detail"></p>
+<p id="result-note" class="check-note"></p>
+<p id="result-ref" class="check-note"></p>
+<h3>Words you produced</h3>
+<ol id="result-words"></ol>
+<p><button id="result-again" type="button">Back to trials</button></p>
+</section>
+
+<section>
+<h2>Attempt history</h2>
+<div id="history"></div>
+</section>
+</main>
+<script src="fluency.js?v=1"></script>
+<script src="sync.js?v=1"></script>
+</body>
+</html>
